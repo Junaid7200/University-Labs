@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question8</title>
+    <style>
+        .main-container {
+            font-family: Arial, sans-serif;
+            margin: 0 auto;
+            max-width: 18%;
+            padding: 10px 30px 5px 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: rgba(0, 0, 0, 0.35) 0px 2px 5px 1px;
+        }
+        .main-container * {
+            padding: 5px;
+        }
+        label {
+            margin-top: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        h1, p {
+            text-align: center;
+        }
+        h1 + p {
+            margin-top: 15px;
+            margin-bottom: 0px;
+            padding: 0px;
+        }
+        .flex-columns {
+            display: flex;
+            flex-direction: column;
+        }
+        input {
+            max-width: 500px;
+            width: 100%;
+            box-sizing: border-box;
+            border: none;
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+                background-color: lightgray;
+                border-radius: 2px;
+                padding: 10px;
+        }
+        input[type="submit"] {
+            background-color: #3d19b7;
+            color: white;
+            padding: 10px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <h1>Register</h1>
+            <p>Kindly fill in this form to register.</p>
+            <div class=" flex-columns form-container">
+                <div class=" flex-columns username-container">
+                    <label for="Username">Username</label>
+                    <input type="text" placeholder="Enter username">
+                </div>
+                <div class=" flex-columns Email-container">
+                    <label for="Email">Email</label>
+                    <input type="email" placeholder="Enter email">
+                </div>
+                <div class=" flex-columns password-container">
+                    <label for="Password">Password</label>
+                    <input type="password" placeholder="Enter password">
+                </div>
+                <div class=" flex-columns confirm-password-container">
+                    <label for="Repeat Password">Repeat Password</label>
+                    <input type="password" placeholder="Repeat password">
+                </div>
+                <div class="Register-btn-container">
+                    <input type="submit" value="Register">
+                </div>
+                <div>
+                    <p>Already have an account? <a href="#">Log in</a></p>
+                </div>
+        </form>
+    </div>
+</body>
+</html>

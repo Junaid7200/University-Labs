@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question5</title>
+    <style>
+        * {
+            margin: 0;
+        }
+        form {
+            margin: 0 auto;
+            max-width: 50%;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            margin-left: 30px;
+        }
+        input[type="submit"] {
+            border-radius: 15px;
+            padding: 1px 8px;
+        }
+        input[type="text"], input[type="email"], input[type="password"], textarea {
+            border-color: lightgray;
+        }
+
+
+    </style>
+</head>
+<body>
+    <form>
+        <h1>My feedback form</h1>
+        <div class="form-container">
+            <ul type="disc">
+                <ul type="disc">
+                    <li>
+                        Name:
+                        <input type="text">
+                    </li>
+                    <li>
+                        Email:
+                        <input type="email">
+                    </li>
+                    <li>
+                        Password:
+                        <input type="password">
+                    </li>
+                    <li>
+                        Please check all the emotions that apply to you:
+                    </li>
+                    <ul type="disc">
+                        <li>
+                            Angry
+                            <input type="checkbox">
+                        </li>
+                        <li>
+                            Sad
+                            <input type="checkbox">
+                        </li>
+                        <li>
+                            Happy
+                            <input type="checkbox">
+                        </li>
+                        <li>
+                            Ambivalent
+                            <input type="checkbox">
+                        </li>
+                    </ul>
+                    <li>
+                        How satisfied were you with our service?
+                    </li>
+                    <ul type="disc">
+                        <li>
+                            Very satisfied
+                            <input type="radio" name="rating">
+                        </li>
+                        <li>
+                            Satisfied
+                            <input type="radio" name="rating">
+                        </li>
+                        <li>
+                            Didn't care
+                            <input type="radio" name="rating">
+                        </li>
+                        <li>
+                            Dissatisfied
+                            <input type="radio" name="rating">
+                        </li>
+                        <li>
+                            Very Dissatisfied
+                            <input type="radio" name="rating">
+                        </li>
+                    </ul>
+
+                    <li>
+                        Further comments: 
+                        <textarea></textarea>
+                    </li>
+                    <li>
+                        Bio photo:
+                        <input type="file">
+                    </li>
+                    <li>
+                        Location visited:
+                        <select name="location">
+                            <option value="" disabled selected>Select location</option>
+                            <option value="location2">Location 2</option>
+                            <option value="location3">Location 3</option>
+                        </select>
+                    </li>
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li>
+                    <input type="submit" value="Submit">
+                </li>
+            </ul>
+        </div>
+    </form>
+</body>
+</html>
