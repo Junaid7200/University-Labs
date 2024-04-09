@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question7</title>
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+<body class="bg-red-500 flex justify-center items-center min-h-screen p-5">
+
+    <div class="bg-white max-w-screen-lg w-full p-5 shadow-lg rounded-lg">
+
+        <!-- Header Image -->
+        <div class="w-full h-[200px] bg-gray-200 bg-cover bg-center mb-5" style="background-image: url('building-q7.jpg');"></div>
+
+        <!-- City Links -->
+        <div class="flex justify-between mb-10 pb-3 border-b border-gray-300 px-5">
+            <a href="#" class="text-gray-800 text-sm hover:text-red-500">Sydney</a>
+            <a href="#" class="text-gray-800 text-sm hover:text-red-500">Melbourne</a>
+            <a href="#" class="text-gray-800 text-sm hover:text-red-500">Los Angeles</a>
+            <a href="#" class="text-gray-800 text-sm hover:text-red-500">London</a>
+            <div class="flex gap-4">
+                <a href="#" class="text-gray-800 text-sm hover:text-red-500">Français</a>
+                <a href="#" class="text-gray-800 text-sm hover:text-red-500">English</a>
+            </div>
+        </div>
+
+        <!-- Content Container -->
+        <div class="flex flex-wrap gap-8">
+
+            <!-- Form Container -->
+            <div class="flex-1 min-w-[300px] pr-5">
+                <h2 class="text-2xl text-gray-800 mb-6">Get in Touch</h2>
+                <form>
+                    <div class="mb-6">
+                        <label for="name" class="block text-gray-600 text-sm mb-2">Name</label>
+                        <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded-lg text-gray-600 placeholder-gray-400" placeholder="Enter your Name">
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="email" class="block text-gray-600 text-sm mb-2">Email</label>
+                        <input type="email" id="email" class="w-full p-3 border border-gray-300 rounded-lg text-gray-600 placeholder-gray-400" placeholder="Enter a valid email address">
+                    </div>
+
+                    <div class="mb-6">
+                        <label for="help" class="block text-gray-600 text-sm mb-2">How can we help?</label>
+                        <textarea id="help" class="w-full p-3 h-[120px] resize-none border border-gray-300 rounded-lg text-gray-600 placeholder-gray-400"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-red-500 text-white py-3 rounded-lg text-sm font-bold uppercase tracking-wider transition-colors duration-300 hover:bg-red-600">Submit</button>
+                </form>
+            </div>
+
+            <!-- Map Container -->
+            <div class="flex-1 min-w-[300px] h-[451px] bg-gray-200 bg-cover bg-center rounded-lg" style="background-image: url('maps-q7.png');">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
