@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question6</title>
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+<body class="flex justify-center items-center min-h-screen bg-gray-100 p-5">
+
+    <div class="flex max-w-[920px] w-full h-[547px] bg-white rounded-lg overflow-hidden shadow-lg">
+
+        <!-- Food image section with orange background shape -->
+        <div class="relative flex-1 bg-white min-h-[400px] overflow-hidden">
+            <div class="absolute w-[134%] h-full bg-orange-500 clip-path-circle top-0 left-0 z-10"></div>
+            <div class="absolute w-[104%] h-full top-[5%] left-[-26%] z-20 bg-cover bg-center rounded-full" style="background-image: url('food-q6.png');"></div>
+        </div>
+
+        <!-- Booking form section -->
+        <div class="flex-1 p-8 bg-gray-100 rounded-br-lg rounded-tr-lg">
+            <h2 class="text-2xl text-gray-800 font-normal mb-6">Book your table</h2>
+            <form>
+                <div class="flex gap-4 mb-5">
+                    <div class="flex-1">
+                        <label for="phone" class="block text-gray-800 text-sm mb-2">Phone</label>
+                        <input type="tel" id="phone" class="w-full p-3 border border-gray-300 rounded-full text-gray-600 placeholder-gray-400" placeholder="Enter your phone (e.g. 555-555-5555)">
+                    </div>
+
+                    <div class="flex-1">
+                        <label for="name" class="block text-gray-800 text-sm mb-2">Name</label>
+                        <input type="text" id="name" class="w-full p-3 border border-gray-300 rounded-full text-gray-600 placeholder-gray-400" placeholder="Enter your Name">
+                    </div>
+                </div>
+
+                <div class="mb-5">
+                    <label for="date" class="block text-gray-800 text-sm mb-2">Date</label>
+                    <input type="text" id="date" class="w-full p-3 border border-gray-300 rounded-full text-gray-600 placeholder-gray-400" placeholder="MM/DD/YYYY">
+                </div>
+
+                <div class="mb-5">
+                    <label for="message" class="block text-gray-800 text-sm mb-2">Message:</label>
+                    <textarea id="message" class="w-full p-3 h-[120px] resize-none border border-gray-300 rounded-lg text-gray-600 placeholder-gray-400" placeholder="Enter your message"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-blue-400 text-white py-3 rounded-full text-sm font-bold uppercase tracking-wider transition-colors duration-300 hover:bg-blue-500">Submit</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
