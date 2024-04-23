@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>question2</title>
+    <script>
+        function compare(){
+            let tenNumbers = document.getElementById("ten-numbers").value;
+            tenNumbers = tenNumbers.split(",");
+            if (tenNumbers.length !== 10 || tenNumbers.some(num =>!validateNum(num))){
+                window.alert("Please enter exactly 10 numbers separated by commas.");
+                return false;
+            };
+            let arr1 = tenNumbers.slice(0, 5);
+            let arr2 = tenNumbers.slice(5, 10);
+
+            console.log("Array 1: ", arr1);
+            console.log("Array 2: ", arr2);
+
+            arr1.sort();
+            arr2.sort();
+            if (arr1.toString() == arr2.toString()) {
+                window.alert("The two arrays have the same elements.");
+            }
+            else {
+                window.alert("The two arrays have different elements.");
+                }
+        }
+        function validateNum(num) {
+            var num_pattern = /^[0-9]+$/;
+            if (!isNaN(num) && num.match(num_pattern)) {
+                return true;
+            } else {
+                return false;
+            }
+        }
+    </script>
+</head>
+<body class="flex justify-center items-center h-[90vh] flex-col">
+    <div class="w-[500px] h-[160px] pt-[30px] pl-[20px] shadow-[0_0_10px_rgba(0,0,0,0.5)] rounded-sm">
+        <form>
+            <label for="first-number"><b>Enter Ten value:</b></label><br>
+            <input id="ten-numbers" type="text" class="mt-[8px] w-[98%] border-solid border-2 border-blue-200 rounded-sm ml-[-6px] p-[2px]">
+            <br>
+            <div class="mt-[20px] flex justify-end pr-[10px]">
+                <button onclick="compare();" class="bg-[#1a73e9] w-[60px] h-[30px] rounded-sm mr-[5px] text-white font-semibold" type="button">OK</button>
+                <input class="bg-white w-[60px] h-[30px] rounded-sm mr-[5px] text-[#1a73e9] font-semibold border-slate-300 border-solid border-2" type="reset" value="Cancel">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
