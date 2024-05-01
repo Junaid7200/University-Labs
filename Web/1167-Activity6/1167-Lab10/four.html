@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question4</title>
+
+    <script>
+        function conversion(event) {
+            event.preventDefault();
+            document.getElementById("inputOne-check").innerHTML = "";
+            let number = document.getElementById("value").value;
+    
+            if (number === "") {
+                document.getElementById("inputOne-check").innerHTML =
+                "<span style='color: red;'>Plz Enter positive value</span>";
+                return;
+            }
+    
+            isValid = validation(number);
+    
+            if (!isValid) {
+                document.getElementById("inputOne-check").innerHTML =
+                "<span style='color: red;'>Plz Enter positive value</span>";
+                return;
+            }
+
+            let bin = document.getElementById("bin").checked;
+            let hex = document.getElementById("hex").checked;
+
+            if (bin) {
+                let binary = Number(number).toString(2);
+                alert(binary);
+            } else if (hex) {
+                let hexadecimal = Number(number).toString(16).toUpperCase();
+                alert(hexadecimal);
+            }
+
+        }
+        function validation(num) {
+            var num_pattern = /^[+]?[0-9]+$/;
+            if (isNaN(num) || !num.match(num_pattern)) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+    </script>
+
+
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form *{
+            margin: 4px;
+        }
+        input[type='text'] {
+            width: 200px;
+            padding: 8px 10px;
+            border: 4px solid black;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: rgb(30, 102, 226);
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        input[type="reset"] {
+            padding: 10px 20px;
+            background-color: rgb(187, 184, 184);
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        input[type="radio"] {
+            border: 2px solid black;
+        }
+        form {
+            width: 400px;
+            height: 150px;
+            border: 4px solid blue;
+            padding: 10px;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <input type="text" id="value" placeholder="">
+            <p id="inputOne-check" style="display: inline-block"></p><br>
+            <b>
+            <input id="bin" type="radio" name="selection"><b>Decimal to Binary</b>
+            </b><br>
+            <b>
+                <input id="hex" type="radio" name="selection"><b>Decimal to Hexadecimal</b>
+                </b><br>
+            <div>
+                <button onclick="conversion(event)" class="ok-btn">OK</button>
+                <input class="cancel-btn" type="reset" value="Cancel">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question4</title>
+    <script>
+        function calc(event) {
+            event.preventDefault();
+            let radias = parseFloat(document.getElementById('radias').value);
+            let area = 3.14 * radias * radias;
+            let circum = 2 * 3.14 * radias;
+            let answer = "";
+            if(document.getElementById('area').checked && document.getElementById('circum').checked) {
+                answer += "area of the circle is: " + area.toFixed(2) + "\n";
+                answer += "circumference of the circle is: " + circum.toFixed(2);
+            }
+            else if(document.getElementById('circum').checked) {
+                answer += "circumference of the circle is: " + circum.toFixed(2);
+            }
+            else if (document.getElementById('area').checked) {
+                answer += "area of the circle is: " + area.toFixed(2) + "\n";
+            }
+            else {
+                answer += "Please select at least one option.";
+            }
+            alert(answer);
+        }
+    </script>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form * {
+            margin: 5px;
+            padding: 5px;
+        }
+        input {
+            padding: 3px;
+            border: 3px solid rgb(9, 154, 199);
+        }
+        button {
+            margin-top: 20px;
+            padding: 6px 60px;
+            background-color: rgb(184, 30, 82);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            
+        }
+        input[type="text"] {
+            width: 160px;
+        }
+        img {
+            width: 300px;
+            height: 200px;
+            margin-top: -30px;
+            margin-left: -60px;
+        }
+        form {
+            width: 300px;
+            height: 200px;
+        }
+        form * {
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <input id="radias" type="text" placeholder="Enter radias"><br>
+            <input type="checkbox" id="area"><b>Area of Circle</b><br>
+            <input type="checkbox" id="circum"><b>Circumference of Circle</b><br>
+
+            <button onclick="calc(event)">Calculate</button>
+        </form>
+        <img src="circle.png" alt="picture of circle">
+    </div>
+</body>
+</html>

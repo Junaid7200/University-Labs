@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question2</title>
+    <script>
+        function swap(event) {
+            event.preventDefault(); 
+            let x = parseInt(document.getElementById("fvalue").value);
+            let y = parseInt(document.getElementById("lvalue").value);
+            if (x == "" || y == "") {
+                alert("Please enter both values.");
+                return;
+            }
+            if (document.getElementById("three").checked) {
+                console.log("Using Third Variable");
+                console.log(x, y);
+                let temp = y;
+                y = x;
+                x = temp;
+                console.log(x, y);
+                console.log("=======================");
+                document.getElementById("fvalue").value = x;
+                document.getElementById("lvalue").value = y;
+            }
+            else if (document.getElementById("nthree").checked) {
+                console.log("Without Using Third Variable");
+                console.log(x, y);
+                [x, y] = [y, x];
+                console.log(x, y);
+                console.log("=======================");
+                document.getElementById("fvalue").value = x;
+                document.getElementById("lvalue").value = y;
+            }
+            else if (document.getElementById("plusminus").checked) {
+                console.log("Using +,- Operator");
+                console.log(x, y);
+                x = x + y;
+                y = x - y;
+                x = x - y;
+                console.log(x, y);
+                console.log("=======================");
+                document.getElementById("fvalue").value = x;
+                document.getElementById("lvalue").value = y;
+
+            }
+            else if (document.getElementById("muldiv").checked) {
+                console.log("Using *,/ Operator");
+                console.log(x, y);
+                x = x * y;
+                y = x / y;
+                x = x / y;
+                console.log(x, y);
+                console.log("=======================");
+                document.getElementById("fvalue").value = x;
+                document.getElementById("lvalue").value = y;
+
+            } 
+            else {
+                alert("Please select a swapping method.");
+            }
+
+        }
+    </script>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form * {
+            margin: 5px;
+            padding: 5px;
+        }
+        input {
+            padding: 3px;
+            border: 3px solid rgb(9, 154, 199);
+        }
+        button {
+            margin-top: 10px;
+            padding: 5px 20px;
+            background-color: rgb(184, 30, 82);
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <input id="fvalue" type="text" placeholder="Enter First Value"><br>
+            <input id="lvalue" type="text" placeholder="Enter Second Value"><br>
+            <input id="three" type="radio" name="operation" value="three"><b>Using Third Variable</b><br>
+            <input id="nthree" type="radio" name="operation" value="nthree"><b>WithoutUsing Third Variable</b><br>
+            <input id="plusminus" type="radio" name="operation" value="plusminus"><b>Using +,- Operator</b><br>
+            <input id="muldiv" type="radio" name="operation" value="muldiv"><b>Using *,/ Operator</b><br>
+            <button onclick="swap(event)">Swapping Value</button>
+
+
+        </form>
+    </div>
+</body>
+</html>

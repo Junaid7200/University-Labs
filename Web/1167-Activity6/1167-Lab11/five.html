@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question5</title>
+    <script>
+        function areaOfTriangle(event) {
+            event.preventDefault();
+            let width = parseFloat(document.getElementById('width').value);
+            let height = parseFloat(document.getElementById('height').value);
+            let area = (width * height) / 2;
+            alert("Area of the triangle is: " + area.toFixed(2));
+        }
+    </script>
+    <style>
+        img {
+            width: 300px;
+            height: 200px;
+            margin-left: -100px;
+        }
+        form {
+            width: 300px;
+            height: 200px;
+        }
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form * {
+            margin: 5px;
+            padding: 5px;
+        }
+        label {
+            width: 60px;
+            display: inline-block;
+        }
+        input[type="text"] {
+            width: 50px;
+        }
+        button {
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <img src="tri2.png" alt="picture of triangle">
+        <form>
+            <p>Enter the width and height of your <br> triangle to calculate the area</p>
+            <label for="width">Width (b): </label>
+            <input type="text" id="width"><br>
+            <label for="height">Height (h): </label>
+            <input type="text" id="height"><br>
+            <button onclick="areaOfTriangle(event)">Calculate area</button>
+        </form>
+    </div>
+</body>
+</html>
