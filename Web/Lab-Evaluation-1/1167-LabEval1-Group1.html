@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group1-Question1-LabEval1</title>
+    <style>
+        body {
+            background-color: #6a5acd;
+        }
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+        input {
+            margin: 2px;
+        }
+        .qualification-container {
+            display: flex;
+        }
+        table *{
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <label for="fname">FIRST NAME</label>
+            <input type="text" required maxlength="30" pattern="[a-zA-Z]+">(max 30 characters a-z and A-Z)<br><br>
+            <label for="lname">LAST NAME</label>
+            <input type="text" required maxlength="30" pattern="[a-zA-Z]+">(max 30 characters a-z and A-Z)<br><br>
+            <label for="fname">DATE OF BIRTH</label>
+            <select>
+                <option selected disabled>Day</option>
+                <option>Monday</option>
+            </select>
+            <select>
+                <option selected disabled>Month</option>
+                <option>January</option>
+            </select>
+            <select>
+                <option selected disabled>Year</option>
+                <option>2002</option>
+            </select><br><br>
+            <label>EMAIL ID</label>
+            <input type="email"><br><br>
+            <label for="">MOBILE NUMBER</label>
+            <input type="text" maxlength="10" pattern="[0-9]+">(10 digit number)<br><br>
+            <label>GENDER</label>
+            Male
+            <input type="radio" name="gender">
+            Female
+            <input type="radio" name="gender">
+            <br><br><br>
+            <label style="vertical-align: top;">ADDRESS</label>
+            <textarea rows="5" cols="35"></textarea>
+            <br><br>
+            <label>CITY</label>
+            <input type="text" maxlength="30" pattern="[a-zA-Z]+">(max 30 characters a-z and A-Z)
+            <br><br>
+            <label>PIN CODE</label>
+            <input type="text" maxlength="6" pattern="[0-9]+">(6 digit number)
+            <br><br>
+            <label>STATE</label>
+            <input type="text" maxlength="30" pattern="[a-zA-Z]+">(max 30 characters a-z and A-Z)
+            <br><br>
+            <label>COUNTRY</label>
+            <input type="text" value="India">
+            <br><br><br>
+            <label>HOBBIES</label>
+            Drawing
+            <input type="checkbox">
+            Singing
+            <input type="checkbox">
+            Dancing
+            <input type="checkbox">
+            Sketching
+            <input type="checkbox">
+            <br>
+            <span style="margin-left:150px">Others</span>
+            <input type="checkbox">
+            <input type="text">
+            <br><br>
+            <div class="qualification-container">
+                <label>QUALIFICATION</label>
+                <table>
+                    <thead>
+                        <th colspan="2">SI.No. Examination</th>
+                        <th>Board</th>
+                        <th>Percentage</th>
+                        <th>Year of Passing</th>
+                    </thead>
+                    <tr>
+                        <td>1</td>
+                        <td>Class X</td>
+                        <td><input type="text" max="10" pattern="[a-zA-Z]+"></td>
+                        <td><input type="text" max="4" pattern="^[1-9][.][0-9][0-9]$"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Class XII</td>
+                        <td><input type="text" max="10" pattern="[a-zA-Z]+"></td>
+                        <td><input type="text" max="4" pattern="^[1-9][.][0-9][0-9]$"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Graduation</td>
+                        <td><input type="text" max="10" pattern="[a-zA-Z]+"></td>
+                        <td><input type="text" max="4" pattern="^[1-9][.][0-9][0-9]$"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Masters</td>
+                        <td><input type="text" max="10" pattern="[a-zA-Z]+"></td>
+                        <td><input type="text" max="4" pattern="^[1-9][.][0-9][0-9]$"></td>
+                        <td><input type="text"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td>(10 char max)</td>
+                        <td>(upto 2 decimal)</td>
+                        <td></td>
+                    </tr>
+                </table>
+            </div>
+            <br><br>
+            <label>COURSES<br>APPLIED FOR</label>
+            BCA
+            <input type="radio" name="course">
+            B.Com
+            <input type="radio" name="course">
+            B.Sc
+            <input type="radio" name="course">
+            B.A
+            <input type="radio" name="course">
+            <br><br>
+
+            <input style="margin-left: 300px;" class="submit-btn" type="submit" value="Submit">
+            <input type="reset" value="Reset">
+
+        </form>
+    </div>
+</body>
+</html>
