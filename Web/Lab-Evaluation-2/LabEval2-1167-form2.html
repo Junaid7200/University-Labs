@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .otp-container {
+            background-color: rgb(20, 19, 19);
+            padding: 40px 30px;
+            text-align: center;
+            width: 400px;
+        }
+    
+        .email-info {
+            color: rgb(92, 87, 87);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        .otp-inputs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .otp-inputs input {
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            text-align: center;
+            border: 1px solid #251f1f;
+            background-color: #000000;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .message {
+            margin-top: 20px;
+            color: white;
+            font-size: 16px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="otp-container">
+        <div class="email-info">OTP sent on ....12@gmail.com</div>
+        <h1>Enter OTP</h1>
+
+        <div class="otp-inputs">
+            <input type="text" maxlength="1" class="otp-field" id="otp-1">
+            <input type="text" maxlength="1" class="otp-field" id="otp-2">
+            <input type="text" maxlength="1" class="otp-field" id="otp-3">
+            <input type="text" maxlength="1" class="otp-field" id="otp-4">
+            <input type="text" maxlength="1" class="otp-field" id="otp-5">
+            <input type="text" maxlength="1" class="otp-field" id="otp-6">
+        </div>
+
+        <div class="message" id="message"></div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const otpFields = document.querySelectorAll('.otp-field');
+            const messageDiv = document.getElementById('message');
+            const consoleOutput = document.getElementById('consoleOutput');
+            
+            let generatedOTP = '';
+            for (let i = 0; i < 6; i++) {
+                generatedOTP += Math.floor(Math.random() * 7) + 3;
+            }
+            
+            console.log(`Generated OTP: ${generatedOTP}`);
+            
+            
+            otpFields.forEach((field, index) => {
+                field.addEventListener('input', function(e) {
+                    this.value = this.value.replace(/[^0-9]/g, '');
+                        
+                        if (index === otpFields.length - 1) {
+                            checkOTPMatch();
+                        }
+                });
+            });
+            
+            function checkOTPMatch() {
+                let enteredOTP = '';
+                otpFields.forEach(field => {
+                    enteredOTP += field.value;
+                });
+                
+                if (enteredOTP === generatedOTP) {
+                    messageDiv.textContent = "OTP match";
+                    console.log("OTP validation successful!");
+                } else {
+                    messageDiv.textContent = "OTP not match";
+                    console.log("OTP validation failed");
+                }
+            }
+        });
+    </script>
+</body>
+</html>
