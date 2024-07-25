@@ -1,0 +1,5 @@
+en
+show access-list
+conf t
+access-list 20 deny 192.168.20.0 0.0.0.255
+int fa0/0.

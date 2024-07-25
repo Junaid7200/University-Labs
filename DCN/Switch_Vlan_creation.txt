@@ -1,0 +1,30 @@
+en
+conf t
+hostname switch_67
+vlan 10
+name ITLab1
+exit
+vlan 20
+name ITLab2
+exit
+vlan 67
+name ITLab3
+exit
+int range fa0/1-2
+switchport access vlan 10
+switchport mode access
+exit
+int range fa0/3-4
+switchport access vlan 20
+switchport mode access
+exit
+int range fa0/5-6
+sw acc vlan 67
+sw m acc
+exit
+interface fa0/24
+switchport mode trunk
+exit
+exit
+show vlan brief
+write
