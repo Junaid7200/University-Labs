@@ -1,0 +1,103 @@
+EI,SchoolName,the address,themail@gmail.com
+C,1
+CS,1,Math
+CSC,1,Math,1
+CSCQ,1,Math,1,1,What is 2+2?,4,3,5,6,4,5
+CSCQ,1,Math,1,2,What is the integral of x dx?,x^2/2,C,2x,x^2/3,x^2/2,5
+CSCQ,1,Math,1,3,What is the derivative of sin(x)?,cos(x),sin(x),-cos(x),-sin(x),cos(x),5
+CSCQ,1,Math,1,4,What is the value of Pi?,3.14159,3,3.14,22/7,3.14159,5
+CSCQ,1,Math,1,5,What is the square root of 16?,4,2,8,6,4,5
+CSCQ,1,Math,1,6,What is the value of e?,2.718,3,2.8,3.14,2.718,5
+CSCQ,1,Math,1,7,What is 10/2?,5,4,6,8,5,5
+CSCQ,1,Math,1,8,What is 7*6?,42,30,36,48,42,5
+CSCQ,1,Math,1,9,What is 9-4?,5,4,3,6,5,5
+CSCQ,1,Math,1,10,What is 3^2?,9,6,8,12,9,5
+CSCQ,1,Math,1,11,What is the integral of 1/x dx?,ln(x),log(x),1/x,x,ln(x),5
+CSCQ,1,Math,1,12,What is the derivative of e^x?,e^x,e^2,x,e^(x-1),e^x,5
+CSCQ,1,Math,1,13,What is the value of cos(0)?,1,0,-1,cos,1,5
+CSCQ,1,Math,1,14,What is the value of sin(90)?0,1,0,-1,sin,1,5
+CSCQ,1,Math,1,15,What is 5+3?,8,6,7,9,8,5
+CSCQ,1,Math,1,16,What is the value of tan(45)?,1,0,tan,-1,1,5
+CSCQ,1,Math,1,17,What is 4*4?,16,8,12,20,16,5
+CSCQ,1,Math,1,18,What is 10-7?,3,2,5,6,3,5
+CSCQ,1,Math,1,19,What is 6/3?,2,1,3,4,2,5
+CSCQ,1,Math,1,20,What is 8+2?,10,6,7,12,10,5
+CSC,1,Math,2
+CSCQ,1,Math,2,1,What is 7+7?,14,12,16,18,14,5
+CSCQ,1,Math,2,2,What is 8*8?,64,56,72,80,64,5
+CSCQ,1,Math,2,3,What is 12-4?,8,7,9,6,8,5
+CSCQ,1,Math,2,4,What is 15/3?,5,4,6,7,5,5
+CSCQ,1,Math,2,5,What is 4+4?,8,7,5,9,8,5
+CSCQ,1,Math,2,6,What is the value of cos(90)?,0,1,cos,-1,0,5
+CSCQ,1,Math,2,7,What is 7-3?,4,3,2,5,4,5
+CSCQ,1,Math,2,8,What is 9*9?,81,72,90,99,81,5
+CSCQ,1,Math,2,9,What is 10+10?,20,19,21,22,20,5
+CSCQ,1,Math,2,10,What is the square root of 81?,9,8,7,6,9,5
+CSCQ,1,Math,2,11,What is 5*5?,25,20,30,35,25,5
+CSCQ,1,Math,2,12,What is 3+3?,6,5,4,7,6,5
+CSCQ,1,Math,2,13,What is the value of sin(0)?,0,1,-1,sin,0,5
+CSCQ,1,Math,2,14,What is 14-7?,7,6,8,5,7,5
+CSCQ,1,Math,2,15,What is 8/4?,2,1,3,4,2,5
+CSCQ,1,Math,2,16,What is 16-4?,12,11,10,9,12,5
+CSCQ,1,Math,2,17,What is 11+2?,13,12,14,15,13,5
+CSCQ,1,Math,2,18,What is 6*6?,36,30,42,48,36,5
+CSCQ,1,Math,2,19,What is 4/2?,2,1,3,4,2,5
+CSCQ,1,Math,2,20,What is 7+5?,12,11,10,9,12,5
+CSC,1,Math,3
+CSCQ,1,Math,3,1,What is 20-10?,10,9,11,8,10,5
+CSCQ,1,Math,3,2,What is 30/5?,6,5,4,7,6,5
+CSCQ,1,Math,3,3,What is 12*12?,144,132,156,168,144,5
+CSCQ,1,Math,3,4,What is 15+5?,20,18,19,21,20,5
+CSCQ,1,Math,3,5,What is the integral of x^2 dx?,x^3/3,C,2x,x^2,x^3/3,5
+CSCQ,1,Math,3,6,What is 9-2?,7,6,5,8,7,5
+CSCQ,1,Math,3,7,What is the derivative of x^2?,2x,3x,x,x^3,2x,5
+CSCQ,1,Math,3,8,What is 18/3?,6,5,4,7,6,5
+CSCQ,1,Math,3,9,What is 11-4?,7,8,6,5,7,5
+CSCQ,1,Math,3,10,What is 5*4?,20,15,25,30,20,5
+CSCQ,1,Math,3,11,What is 14+6?,20,18,19,21,20,5
+CSCQ,1,Math,3,12,What is 22-11?,11,10,12,13,11,5
+CSCQ,1,Math,3,13,What is the value of tan(90)?,undefined,0,tan,1,undefined,5
+CSCQ,1,Math,3,14,What is 8+8?,16,15,17,18,16,5
+CSCQ,1,Math,3,15,What is 3*3?,9,6,8,10,9,5
+CSCQ,1,Math,3,16,What is 9/3?,3,2,4,5,3,5
+CSCQ,1,Math,3,17,What is 7-1?,6,5,7,8,6,5
+CSCQ,1,Math,3,18,What is 2^3?,8,6,7,9,8,5
+CSCQ,1,Math,3,19,What is the value of sin(180)?,0,1,sin,-1,0,5
+CSCQ,1,Math,3,20,What is the value of cos(180)?,1,-1,0,cos,-1,4
+CS,1,Physics
+CSC,1,Physics,1
+CSCQ,1,Physics,1,1,What is the speed of light?,3*10^8 m/s,3*10^6 m/s,3*10^7 m/s,3*10^5 m/s,3*10^8 m/s,5
+CSCQ,1,Physics,1,2,What is Newton's first law?,Inertia,Force equals mass times acceleration,Action equals reaction,Energy conservation,Inertia,5
+CSCQ,1,Physics,1,3,What is the unit of force?,Newton,Joule,Watt,Pascal,Newton,5
+CSCQ,1,Physics,1,4,What is the acceleration due to gravity?,9.8 m/s^2,8.9 m/s^2,10 m/s^2,9 m/s^2,9.8 m/s^2,5
+CSCQ,1,Physics,1,5,What is the formula for kinetic energy?,0.5*m*v^2,m*v,0.5*m*v,m*v^2,0.5*m*v^2,5
+CSCQ,1,Physics,1,6,What is the frequency of a wave?,Number of cycles per second,Distance per cycle,Speed of wave,Height of wave,Number of cycles per second,5
+CSCQ,1,Physics,1,7,What is the unit of electric current?,Ampere,Volt,Watt,Ohm,Ampere,5
+CSCQ,1,Physics,1,8,What is Ohm's law?,V=IR,P=IV,E=mc^2,F=ma,V=IR,5
+CSCQ,1,Physics,1,9,What is the formula for momentum?,p=mv,F=ma,E=mc^2,KE=0.5mv^2,p=mv,5
+CSCQ,1,Physics,1,10,What is the unit of power?,Watt,Joule,Newton,Ampere,Watt,5
+CSCQ,1,Physics,1,11,What is the definition of work?,Force times distance,Mass times velocity,Force per unit area,Energy per unit time,Force times distance,5
+CSCQ,1,Physics,1,12,What is the formula for potential energy?,mgh,0.5mv^2,mc^2,Fd,mgh,5
+CSCQ,1,Physics,1,13,What is the value of Planck's constant?,6.626*10^-34 Js,3*10^8 m/s,1.6*10^-19 C,9.8 m/s^2,6.626*10^-34 Js,5
+CSCQ,1,Physics,1,14,What is the unit of energy?,Joule,Watt,Newton,Ampere,Joule,5
+CSCQ,1,Physics,1,15,What is the value of the gravitational constant?,6.674*10^-11 N(m/kg)^2,3*10^8 m/s,1.6*10^-19 C,9.8 m/s^2,6.674*10^-11 N(m/kg)^2,5
+CSCQ,1,Physics,1,16,What is the definition of pressure?,Force per unit area,Mass times acceleration,Energy per unit charge,Distance per unit time,Force per unit area,5
+CSCQ,1,Physics,1,17,What is the unit of frequency?,Hertz,Newton,Joule,Watt,Hertz,5
+CSCQ,1,Physics,1,18,What is the formula for wave speed?,v=fλ,P=IV,E=mc^2,F=ma,v=fλ,5
+CSCQ,1,Physics,1,19,What is the unit of capacitance?,Farad,Henry,Ohm,Volt,Farad,5
+CSCQ,1,Physics,1,20,What is the unit of magnetic field?,Tesla,Weber,Henry,Farad,Tesla,5
+CSC,1,Physics,2
+CSCQ,1,Physics,2,1,What is Coulomb's law?,F=k(q1*q2)/r^2,F=ma,E=mc^2,V=IR,F=k(q1*q2)/r^2,5
+CSCQ,1,Physics,2,2,What is the unit of inductance?,Henry,Farad,Ohm,Weber,Henry,5
+CSCQ,1,Physics,2,3,What is the formula for pressure?,P=F/A,F=ma,P=IV,V=IR,P=F/A,5
+CSCQ,1,Physics,2,4,What is the principle of conservation of energy?,Energy cannot be created or destroyed,Force equals mass times acceleration,Action equals reaction,Momentum is conserved,Energy cannot be created or destroyed,5
+CSCQ,1,Physics,2,5,What is the formula for electric field?,E=F/q,V=IR,P=IV,F=ma,E=F/q,5
+CSCQ,1,Physics,2,6,What is the formula for magnetic flux?,Φ=B*A,V=IR,P=IV,E=mc^2,Φ=B*A,5
+CSCQ,1,Physics,2,7,What is the unit of resistance?,Ohm,Ampere,Watt,Volt,Ohm,5
+CSCQ,1,Physics,2,8,What is the unit of electric charge?,Coulomb,Farad,Henry,Weber,Coulomb,5
+CSCQ,1,Physics,2,9,What is the formula for acceleration?,a=Δv/Δt,F=ma,E=mc^2,P=IV,a=Δv/Δt,5
+CSCQ,1,Physics,2,10,What is the value of Boltzmann constant?,1.38*10^-23 J/K,6.626*10^-34 Js,9.8 m/s^2,3*10^8 m/s,1.38*10^-23 J/K,5
+CSCQ,1,Physics,2,11,What is the formula for centripetal force?,F=mv^2/r,F=ma,E=mc^2,P=IV,F=mv^2/r,5
+CSCQ,1,Physics,2,12,What is the unit of temperature?,Kelvin,Celsius,Fahrenheit,Joule,Kelvin,5
+CSCQ,1,Physics,2,13,What is the unit of luminous intensity?,Candela,Lumen,Weber,Farad,Candela,5
+CSCQ,1,Physics,2,14,What is the formula for angular momentum?,L=Iω,F=ma,P=,Farad,Candela,5
