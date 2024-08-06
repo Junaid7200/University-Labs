@@ -1,0 +1,55 @@
+enable
+configure terminal
+interface fastEthernet0/0
+no sh
+exit
+interface fastEthernet0/0.10
+encapsulation dot1Q 10
+ip add 192.168.67.1 255.255.255.248
+ip nat inside
+exit
+interface fastEthernet0/0.20
+encapsulation dot1Q 20
+ip add 192.168.67.9 255.255.255.248
+ip nat inside
+exit
+interface fastEthernet0/0.67
+encapsulation dot1Q 67
+ip add 192.168.67.17 255.255.255.248
+ip nat inside
+exit
+ip dhcp pool 67.0
+network 192.168.67.0 255.255.255.248
+default-router 192.168.67.1
+dns-server 8.8.8.8
+exit
+ip dhcp pool 67.8
+network 192.168.67.8 255.255.255.248
+default-router 192.168.67.9
+dns-server 8.8.8.8
+exit
+ip dhcp pool 67.16
+network 192.168.67.16 255.255.255.248
+default-router 192.168.67.17
+dns-server 8.8.8.8
+exit
+interface Serial0/1
+ip address 2.2.1.1 255.255.255.252
+ip nat outside
+no shutdown
+exit
+interface Serial0/0
+ip address 1.1.1.1 255.255.255.252
+no shutdown
+exit
+ip route 8.8.8.0 255.255.255.0 ser0/1
+do show ip route
+access-list 10 permit 192.168.67.0 0.0.0.255
+ip nat inside source list 10 interface ser0/1 overload
+do sh ip nat translations
+ip route 192.168.67.24 255.255.255.248 ser0/0
+ip route 192.168.67.32 255.255.255.248 ser0/0
+ip route 192.168.67.40 255.255.255.248 ser0/0
+do show ip route
+end
+write
