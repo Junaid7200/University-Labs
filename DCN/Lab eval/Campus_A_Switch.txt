@@ -1,0 +1,13 @@
+en
+conf t
+ho Campus_A_Switch
+vlan 67
+name ITLab1
+int range fa0/1-2
+sw m acc
+sw acc vlan 67
+int fa0/24
+sw acc trunk
+exit
+do sh vlan brief
+write
