@@ -1,0 +1,30 @@
+en 
+conf t
+ho Campus_A_Router
+int fa0/0
+no sh
+int fa0/0.67
+encapsulation dot1Q 67
+ip add 192.168.67.33 255.255.255.224
+ip dhcp pool 67.32
+net 192.168.67.32 255.255.255.224
+default-router 192.168.67.33
+dns 8.8.8.8
+int se0/0
+ip add 200.200.67.1 255.255.255.252
+no sh
+int se0/1
+ip add 2.2.1.1 255.255.255.252
+no sh
+access-list 10 permit 192.168.67.0 0.0.0.255
+ip nat inside source list 10 int se0/1 overload
+router ospf 1
+network 192.168.67.32 0.0.0.31 area 0
+network 200.200.67.0 0.0.0.3 area 0
+show ip interface brief
+show ip ospf neighbor
+ip route 8.8.8.0 255.255.255.0 se0/1
+int fa0/0.67
+ip nat inside
+int se0/1
+ip nat outside
