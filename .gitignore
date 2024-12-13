@@ -92,8 +92,20 @@ tempCodeRunnerFile.*
 Thumbs.db
 .DS_Store
 desktop.ini
+*Zone.Identifier
+
+# ===========================
+# Visual Studio
+# ===========================
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
 # ===========================
 # Project Specific
 # ===========================
 untrackedFiles.txt
+*-commit-plan.txt
