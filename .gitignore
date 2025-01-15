@@ -112,3 +112,10 @@ untrackedFiles.txt
 *-commit-plan.txt
 *-commits.txt
 cleanup-commits.txt
+
+# ===========================
+# Submodules to Ignore
+# ===========================
+OS-PDC/5th semester OS/Docker-Part2/Docker-Basics/docker-basic1
+OS-PDC/5th semester OS/Labs/Lab-9
+OS-PDC/6th semester PDC/OMP/A1-H/Assignment-Part1-OpenMP-Parallel-Programming
