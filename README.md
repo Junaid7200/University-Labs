@@ -375,18 +375,6 @@ cd Web/1167-Activity1
 
 ---
 
-## 🤝 Contributing
-
-This repository is primarily for academic archival purposes. However, if you spot any issues or have suggestions:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Commit your changes (`git commit -m 'Add some improvement'`)
-4. Push to the branch (`git push origin feature/improvement`)
-5. Open a Pull Request
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -397,25 +385,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Junaid Ahmad**
+**Junaid**
 - GitHub: [@Junaid7200](https://github.com/Junaid7200)
-- LinkedIn: [Connect with me](https://linkedin.com/in/junaid-ahmad)
 - Email: junaidahmad7200@gmail.com
-
----
-
-## 🙏 Acknowledgments
-
-- **NUST (National University of Sciences and Technology)** - For providing excellent education and learning opportunities
-- **Course Instructors** - For their guidance and mentorship throughout these courses
-- **Open Source Community** - For the tools and resources that made this learning journey possible
-
----
 
 <div align="center">
 
 ### ⭐ If you find this repository helpful, please consider giving it a star!
-
-**Made with ❤️ by Junaid Ahmad**
 
 </div>
