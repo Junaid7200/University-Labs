@@ -387,7 +387,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Junaid**
 - GitHub: [@Junaid7200](https://github.com/Junaid7200)
-- Email: junaidahmad7200@gmail.com
+- Email: junaidjaffery1@gmail.com
 
 <div align="center">
 
