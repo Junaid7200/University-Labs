@@ -103,9 +103,12 @@ desktop.ini
 *.user
 *.userosscache
 *.sln.docstates
+Assembly/Lab_Eval_asm/Irvine32.lib
 
 # ===========================
 # Project Specific
 # ===========================
 untrackedFiles.txt
 *-commit-plan.txt
+*-commits.txt
+cleanup-commits.txt
