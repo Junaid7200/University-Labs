@@ -1,0 +1,74 @@
+// avl means Adelson, Velsky and Landis since these dudes came up with AVL trees
+// each node has a balance factor, which is the difference between its left and right subtree, a node is balanced if this factor is -1 or 0 or 1
+// so whenever the factor is other then -1 0 and 1, that node is unbalanced, so we must balance it
+// we perform rotations in order to balance the tree, there are 4 types of rotations, left right and double right and double left rotations
+// if we do insertion or deletion, we might mess up the balance and therefore we might need to do rotations inside those methods as well
+
+
+
+// rotation explanations
+// left rotation: if the right subtree has an imbalance, as in the balance factor is not -1 0 or 1. lets take an example
+                                                                                                                //         1
+                                                                                                                //          \
+                                                                                                                //           2
+                                                                                                                //            \
+                                                                                                                //             3
+// that is a right imbalance, so we do a left rotation like this
+                                                            //          2
+                                                            //         / \
+                                                            //        1   3     the middle node becomes the root and the previous root moves to the left child spot
+
+// right rotation: if the left subtree is imbalanced like this
+                                                        //         1
+                                                        //        /
+                                                        //       2
+                                                        //      /               we will do the almost exact same thing, the middle node becomes root and the original root is the right child 
+                                                        //     3    
+
+                                                        //            2
+                                                        //           / \
+                                                        //          3   1
+#include <iostream>
+using namespace std;
+
+// class to represent one node of a BST, each node has 2 pointers and one data element
+class TreeNode {
+public:
+    int data;
+    TreeNode* left;
+    TreeNode* right;
+    int height; // this is the additional data member we need for the avl
+    
+    // Constructor to initialize data and pointers
+    TreeNode(int value) {
+        data = value;   
+        left = nullptr;
+        right = nullptr;
+        height = 1;
+    }
+
+    int getHeight(TreeNode* node) {
+        if (node == nullptr) return 0;
+        return node->height;
+    }
+    int getBalanceFactor(TreeNode* node) {
+        if (node == nullptr) return 0;
+        return getHeight(node->left) - getHeight(node->right); 
+    }
+    void updateHeight(TreeNode* node) {
+    if (node == nullptr) return;
+    node->height = 1 + max(getHeight(node->left), getHeight(node->right));
+}
+};
+
+
+
+
+int main () {
+
+
+
+
+
+return 0;
+}

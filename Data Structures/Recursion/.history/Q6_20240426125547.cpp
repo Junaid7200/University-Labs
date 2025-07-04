@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+long long FibonacciUsingRecursion(int n) {
+    if (n == 0) return 0;
+    else {
+        return FibonacciUsingRecursion(n-1) + FibonacciUsingRecursion(n-2);
+        
+    }
+}
+
+int main () {
+
+int n;
+cout << "upto how many digits till you want the fib printed" << endl;
+
+for (int i = 0; i < n)
+
+
+return 0;
+}

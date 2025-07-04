@@ -1,0 +1,89 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+#include <algorithm>
+
+using namespace std;
+
+class Node {
+    public:
+    int data;
+    Node* next;
+
+    Node(int data) {
+        this->data = data;
+        this->next = NULL;
+    }
+    Node() {
+        next = NULL;
+    }
+    void setData(int data) {this -> data = data; }
+    void setNext (Node* node) {this -> next = node; }
+    int getData() {return data; }
+    Node* getNext() {return next; }
+
+
+};
+
+class LinkedList {
+    Node* Head;
+    int size;
+    int currentSize;
+
+LinkedList(int s) {
+    size = s;
+    Head = NULL;
+}
+LinkedList() {}
+bool isFull() {
+    if (currentSize == size) {
+        return true;
+    }
+    else {
+        return false;
+    }
+}
+bool isEmpty() {
+    if (Head == NULL) {
+        return true;
+    }
+    else return false;
+} 
+void insert(int data) {
+    if (isFull()) {
+        cout << "The stack is full" << endl;
+        return;
+    }
+    else {
+        Node* newNode = new Node(data);
+        newNode->setNext(Head);
+        Head = newNode;
+        currentSize++;
+        return;
+    }
+}
+
+    void Delete() {
+        if (isEmpty()) {
+            cout << "The stack is empty" << endl;
+            return;
+        }
+        else {
+            Node* temp = Head;
+            Head = Head->getNext();
+            currentSize--;
+            
+        }
+    }
+
+};
+
+
+int main () {
+
+
+
+
+
+return 0;
+}

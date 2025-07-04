@@ -1,0 +1,95 @@
+#include <iostream>
+using namespace std;
+
+const int MAX_SIZE = 100; // since arrays are static, we gotta give a constant value here for the array size
+
+class ArrayQueue {
+private:
+    int arr[MAX_SIZE];
+    int front, rear;
+public:
+    ArrayQueue() {
+        front = -1;
+        rear = -1;
+    }
+
+    bool isEmpty() {
+        return front == -1; 
+    }
+
+    bool isFull() {
+        return (rear + 1) % MAX_SIZE == front;
+    }
+
+    void Enqueue(int data) {
+        if (isFull()) {
+            cout << "Queue is full. Cannot enqueue." << endl;
+            return;
+        }
+        if (isEmpty()) {
+            front = rear = 0;
+        } else {
+            rear = (rear + 1) % MAX_SIZE;
+        }
+        arr[rear] = data;
+    }
+
+    void Dequeue() {
+        if (isEmpty()) {
+            cout << "Queue is empty. Cannot dequeue." << endl;
+            return;
+        }
+        if (front == rear) {
+            front = rear = -1;
+        } else {
+            front = (front + 1) % MAX_SIZE;
+        }
+    }
+
+    int GetFront() {
+        if (isEmpty()) {
+            cout << "Queue is empty." << endl;
+            return -1; // Or throw an exception
+        }
+        return arr[front];
+    }
+
+    void PrintQueue() {
+        if (isEmpty()) {
+            cout << "Queue is empty." << endl;
+            return;
+        }
+        int i = front;
+        while (i != rear) {
+            cout << arr[i] << " ";
+            i = (i + 1) % MAX_SIZE;
+        }
+        cout << arr[rear] << endl;
+    }
+};
+
+int main() {
+    ArrayQueue queue;
+    queue.PrintQueue();
+
+    queue.Enqueue(100);
+    queue.PrintQueue();
+
+    queue.Enqueue(200);
+    queue.PrintQueue();
+
+    queue.Enqueue(300);
+    queue.PrintQueue();
+
+    queue.Enqueue(400);
+    queue.PrintQueue();
+
+    cout << "The Front element is " << queue.GetFront() << endl;
+
+    queue.Dequeue();
+    queue.PrintQueue();
+
+    queue.Dequeue();
+    queue.PrintQueue();
+    return 0;
+}

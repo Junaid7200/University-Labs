@@ -1,0 +1,52 @@
+#include <iostream>
+using namespace std;
+
+class MinHeap {
+    public:
+    int capacity;
+    int currentSize;
+    int* heap;
+
+MinHeap(int capacity) {
+    this->capacity = capacity;
+    heap = new int[capacity];
+}
+
+void Swap(int& a, int& b) {
+    int temp = a;
+    a = b;
+    b = temp;
+}
+
+void heapifyup (int index){
+    while (0 < index) {
+    int smallest = index;
+    int parent = (index - 1) / 2;
+    if (heap[parent] > heap[smallest]) {
+        Swap(heap[parent], heap[smallest]);
+        index = parent;
+    }
+}
+}
+
+void heapifydown (int index) {
+    int smallest = index;
+    int left = index * 2 + 1;
+    int right = index * 2 + 2;
+
+    
+}
+
+
+};
+
+
+
+int main () {
+
+
+
+
+
+return 0;
+}

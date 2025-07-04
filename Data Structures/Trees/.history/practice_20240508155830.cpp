@@ -1,0 +1,239 @@
+#include <iostream>
+#include <queue>
+using namespace std;
+
+
+// class to represent one node of a BST, each node has 2 pointers and one data element
+class TreeNode {
+public:
+    int data;
+    TreeNode* left;
+    TreeNode* right;
+    
+    // Constructor to initialize data and pointers
+    TreeNode(int value) {
+        data = value;   
+        left = nullptr;
+        right = nullptr;
+    }
+};
+
+// insert method, logic is as follows:
+// insert node with both null left and right pointers, then insert on the left or right side of that root depending on condition
+// condition in my method is that first value will be root node, then if next value is smaller then it goes to left side into the left subtree
+// if value is greater then root then it goes to the right subtree
+TreeNode* insert(TreeNode* root, int value) {
+    // if the root passed into the method is null then we make a new node using our parameterized constructor and return that
+    if (root == nullptr) {
+        return new TreeNode(value);
+    }
+    
+    // if the value provided is less or greater then root, then this block executes, we start recursion and look for the node that points to null, when we find it, the above if condition would be met and the new node will be created
+    if (value < root->data) {
+        root->left = insert(root->left, value);
+    } else {
+        root->right = insert(root->right, value);
+    }
+    
+    return root;
+}
+
+// inorder traversal is simply printing the tree nodes in ascending order, so if we print the left child, then the root and then the right child, then that would be ascending order, so gotta print the entire left subtree, then the original root, then the right subtree. 
+void inorderTraversal(TreeNode* root) {
+    if (root != nullptr) {
+        inorderTraversal(root->left);
+        cout << root->data << " ";
+        inorderTraversal(root->right);
+    }
+}
+// preorder is when we start off by printing the root, then we print the left child, then the right child, so in a tree, we print the original root first, then the left subtree
+// then the right subtree, so root->left->right
+void preorderTraversal(TreeNode* root) {
+    if (root != nullptr) {
+        cout << root->data << " ";     // Step 1: Visit current (root) node
+        preorderTraversal(root->left); // Step 2: Traverse left subtree
+        preorderTraversal(root->right);// Step 3: Traverse right subtree
+    }
+}
+
+// post order is when we leave the root till the end, so we first print the entire left subtree, then right subtree, and then we finally print the original root
+// remember, the same conditions apply within the tiny left and right subtrees, each group of root, left child and right child can be considered its own tree.
+// left->right->root
+void postorderTraversal(TreeNode* root) {
+    if (root != nullptr) {
+        postorderTraversal(root->left);  // Step 1: Traverse left subtree
+        postorderTraversal(root->right); // Step 2: Traverse right subtree
+        cout << root->data << " ";       // Step 3: Visit current (root) node
+    }
+}
+
+
+
+
+// we would print level by level here, kinda complicated and not part of the lab plan 
+void levelOrderTraversal(TreeNode* root) {  // we got the original root node from the main passed in as an argument
+    if (root == nullptr) return;
+
+    // Create a queue to store nodes at each level
+    queue<TreeNode*> q;
+    // Enqueue the root node
+    q.push(root);
+    // Traverse the tree level by level using a while loop
+    while (!q.empty()) {
+        // Dequeue a node and print it and then store its left and right child into the queue until we get both children as nullptr
+        TreeNode* current = q.front();
+        q.pop();
+        cout << current->data << " ";
+
+        // Enqueue the left child (if exists)
+        if (current->left != nullptr) {
+            q.push(current->left);
+        }
+        // Enqueue the right child (if exists)
+        if (current->right != nullptr) {
+            q.push(current->right);
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+// this method would simply traverse the 
+TreeNode* minValueNode(TreeNode* node) {
+    TreeNode* current = node;
+    while (current && current->left != nullptr) {
+        current = current->left;
+    }
+    return current;
+}
+
+TreeNode* deleteNode(TreeNode* root, int key) {
+    if (root == nullptr) return root;
+
+    // If the key to be deleted is smaller than the root's key, 
+    // then it lies in the left subtree
+    if (key < root->data) {
+        root->left = deleteNode(root->left, key);
+    }
+    // If the key to be deleted is greater than the root's key, 
+    // then it lies in the right subtree
+    else if (key > root->data) {
+        root->right = deleteNode(root->right, key);
+    }
+    // If the key is the same as the root's key, then this is the node to be deleted
+    else {
+        // Node with only one child or no child
+        if (root->left == nullptr) {
+            TreeNode* temp = root->right;
+            delete root;
+            return temp;
+        } else if (root->right == nullptr) {
+            TreeNode* temp = root->left;
+            delete root;
+            return temp;
+        }
+
+        // Node with two children: Get the inorder successor (smallest in the right subtree)
+        TreeNode* temp = minValueNode(root->right);
+
+        // Copy the inorder successor's content to this node
+        root->data = temp->data;
+
+        // Delete the inorder successor
+        root->right = deleteNode(root->right, temp->data);
+    }
+    return root;
+}
+
+TreeNode* search(TreeNode* root, int key) {
+    // If the root is null or the key is found at the root, return the root
+    if (root == nullptr) {
+        return root;
+    }
+    if (root->data == key) {
+        cout << "Value found" << endl;
+        return root;
+    }
+
+    // If the key is smaller than the root's key, search in the left subtree
+    if (key < root->data) {
+        return search(root->left, key);
+    }
+    // If the key is greater than the root's key, search in the right subtree
+    return search(root->right, key);
+}
+
+
+
+
+int main() {
+    // Create an empty binary tree
+    TreeNode* root = nullptr;
+
+// Insert some values into the binary tree
+root = insert(root, 10);
+insert(root, 2); 
+insert(root, 1); 
+insert(root, 3); 
+insert(root, 4); 
+insert(root, 6); 
+insert(root, 5); 
+insert(root, 15);
+insert(root, 12);
+insert(root, 11);
+insert(root, 13);
+insert(root, 20);
+
+cout << root -> data << endl;
+deleteNode(root, 20);
+cout << root -> data << endl;
+deleteNode(root, 1);
+cout << root -> data << endl;
+deleteNode(root, 2);
+cout << root -> data << endl;
+deleteNode(root, 6);
+cout << root -> data << endl;
+deleteNode(root, 10);
+cout << root -> data << endl;
+deleteNode(root, 11);
+cout << root -> data << endl;
+deleteNode(root, 12);
+cout << root -> data << endl;
+
+
+//              the tree would look like this after insertion
+                //          10
+                //        /    \            
+                //       /      \
+                //     2         15
+                //    / \        / \
+                //   1   3      12  20
+                //        \     / \
+                //         4   11  13
+                //          \
+                //           6
+                //          /
+                //         5
+
+
+
+        
+    // Perform inorder traversal to display the elements of the tree
+    cout << "Inorder Traversal: ";
+    inorderTraversal(root);
+    cout << endl;
+    cout << "Preorder Traversal: ";
+    preorderTraversal(root);
+    cout << endl << "Postorder Traversal: ";
+    postorderTraversal(root);
+    cout << endl << "Levelorder Traversal: ";
+    levelOrderTraversal(root);
+    return 0;
+}

@@ -1,0 +1,36 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+#include <algorithm>
+
+using namespace std;
+
+class Node {
+    public:
+    int data;
+    Node* next;
+    Node(int data) {
+        this->data = data;
+        this->next = NULL;
+    }
+    Node() {
+        next = NULL;
+    }
+    void setData(int data) {this -> data = data; }
+    void setNext (Node* node) {this -> next = node; }
+    int getData() {return data; }
+    Node* getNext() {return next; }
+
+
+};
+
+
+
+int main () {
+
+
+
+
+
+return 0;
+}

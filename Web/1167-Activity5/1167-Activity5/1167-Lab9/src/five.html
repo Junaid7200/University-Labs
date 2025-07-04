@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question5</title>
+    <link href="./output.css" rel="stylesheet">
+
+    <script>
+        function checkPalindrome() {
+            var string = document.getElementById("string").value;
+            if (string == "" || string.trim() == "") {
+                alert("Please enter a valid string.");
+                return false;
+            }
+            var reverse = "";
+            for (var i = string.length - 1; i >= 0; i--) {
+                reverse += string[i];
+            }
+            if (string == reverse) {
+                alert("The string is a palindrome.");
+            } 
+            else {
+                alert("The string is not a palindrome.");
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="flex flex-col justify-center items-center h-[90vh]">
+        <form class="px-[10px] pt-[15px] pb-[30px] w-[500px] h-[160px] border-2 border-solid border-slate-300 rounded-lg">
+            <input class="m-0 w-[99%] rounded-sm border-2 border-solid border-slate-300 py-[12px] px-[20px] placeholder:font-bold placeholder:text-[14px]" id="string" type="text" placeholder="Enter the String">
+            <br><br>
+            <button id="submit" onclick="checkPalindrome();" class="p-0 m-0 w-[30%] h-[30%] px-[15px]  py-[5px] border-0 bg-[#27a844] text-white rounded-sm font-semibold ml-[30px] inline-block" type="button">Check Palindrome</button>
+
+            <button id="submit" class="p-0 m-0 w-[25%] h-[30%] px-[15px]  py-[5px] border-0 bg-[#cd3344] text-gray-200 rounded-sm font-semibold ml-[140px] inline-block" type="button">Reset Value</button>
+        </form>
+    </div>
+</body>
+</html>

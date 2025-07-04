@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question1</title>
+    <script>
+let num;
+let answer;
+function setup() {
+    num = parseInt(document.getElementById("num").value);
+    let Basic = document.getElementById("basic").checked;
+    let intermediate = document.getElementById("intermediate").checked;
+    let advance = document.getElementById("advance").checked;
+    answer = 10;
+    if (Basic) {
+        answer = Math.floor(Math.random() * (10 - 1 + 1)) + 1;
+    } 
+    else if (intermediate) {
+        answer =  Math.floor(Math.random() * (100 - 50 + 1)) + 50;
+    } 
+    else if (advance) {
+        answer = Math.floor(Math.random() * (500 - 100 + 1)) + 100;
+    }
+    else {
+        alert("Please select a difficulty level.");
+        return;
+    }
+}
+function check(event) {
+    event.preventDefault(); 
+    num = parseInt(document.getElementById("num").value);
+    if (num == answer) {
+        alert("Correct Answer!");
+        return True;
+    } 
+    else 
+    {
+        alert("Wrong Answer!, the actual value is " + answer + " and the number you guessed is " + num);
+        return False;
+    }
+    document.getElementById("num").value = '';
+}
+    </script>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        input[type="radio"] {
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+        input[type="text"] {
+            padding: 5px;
+            width: 200px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        .btn-container{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="reset"] {
+            padding: 10px 20px;
+            background-color: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form name="form">
+            <input id="num" type="text" placeholder="Enter Only Numeric Value"><br>
+            <input onclick="setup()"  id="basic" type="radio" name="difficulty"><b>Basic Level</b><br>
+            <input onclick="setup()" id="intermediate" type="radio" name="difficulty"><b>Intermediate Level</b><br>
+            <input onclick="setup()" id="advance" type="radio" name="difficulty"><b>Advance Level</b>
+        <div class="btn-container">
+            <button onclick="check(event)">Check</button>
+            <input type="reset" value="Reset">
+        </div>
+        </form>
+    </div>
+</body>
+</html>

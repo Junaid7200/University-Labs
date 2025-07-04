@@ -1,0 +1,62 @@
+#include <iostream>
+using namespace std;
+const int Size = 5;
+class stack{
+    
+    int Array[Size];
+    int Top;
+    public: 
+    stack(){
+        Top = 0;   
+    }
+    bool isfull(){
+        if(Top == Size)
+        return true;
+        else
+        return false;
+    }
+    bool isEmpty(){
+        if(Top == 0)
+        return true;
+        else
+        return false;
+    }
+    void push(int num){
+       if(isfull()){
+        cout<<"Your stack is full!";
+        return;
+       }
+       else{
+        Array[Top++] = num;
+       }
+    }
+    void pop(){
+      if(isEmpty()){
+        cout<<"Cannot pop. Your stack is already Empty!";
+        return;
+      }
+      else{
+        Top--;
+      }
+    }
+    void size(){
+        cout<<"Size of your stack is: "<<Top<<endl;
+    }
+    void Display(){
+      for(int i=Top-1; i>=0; i--){
+        cout<<Array[i]<<endl;
+      }
+    }
+
+};
+
+int main () {
+
+stack S1;
+S1.pop();
+cout<<"====================================="<<endl;
+
+
+
+return 0;
+}

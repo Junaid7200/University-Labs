@@ -1,0 +1,114 @@
+#include <iostream>
+using namespace std;
+
+
+class Node {
+    public:
+    int data;
+    Node* next;
+
+    Node(int data) {
+        this -> data = data;
+        this -> next = NULL;
+}
+void setData(int data) { this -> data = data; }
+void setNext(Node* node) { this -> next = node; }
+int getData() { return this -> data; }
+Node* getNext() { return this -> next; }
+};
+
+class LinkedList {
+    public:
+    Node* Head;
+    int size;
+    int currentSize = 0;
+    void setSize(int s) { this -> size = s; }
+    int GetCurrentSize() {return currentSize;}
+
+    LinkedList(int size) {
+        Head = NULL;
+        setSize(size);
+    }
+    bool isFull() {
+        if (currentSize == size) {
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+    bool isEmpty() {
+        if (Head == NULL) {
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+ // Insert a new node with the given value at the beginning of the list
+    void insert(int value) {
+        if (isFull()) {
+            cout << "List is full" << endl;
+            return;
+        }
+        Node* newNode = new Node(value);
+        newNode->next = Head;
+        Head = newNode;
+        currentSize++;
+    }
+
+// Delete the first node (i.e., the head) of the list
+void Delete() {
+    if (isEmpty())
+        return;
+
+    Node* temp = Head;
+    Head = Head->next;
+    currentSize--;
+    delete temp;
+}
+
+    void displayBackwards() {
+        Node* temp = Head;
+        while (temp != nullptr) {
+            cout << temp->getData() << " ";
+            temp = temp->next;
+        }
+        cout << endl;
+    }
+
+
+
+
+};
+
+
+
+
+int main () {
+
+    LinkedList l1 = LinkedList(5);
+    l1.insert(10);
+    l1.insert(20);
+    l1.insert(30);
+    l1.insert(40);
+    l1.insert(50);
+    l1.insert(50);
+    l1.displayBackwards();
+    cout << l1.GetCurrentSize() << endl;
+    l1.Delete();
+    l1.displayBackwards();
+    cout << l1.GetCurrentSize() << endl;
+    //l1.insert(30);
+    l1.insert(40);
+    l1.displayBackwards();
+    cout << l1.GetCurrentSize() << endl;
+    //l1.displayBackwards();
+
+
+
+
+
+
+return 0;
+}

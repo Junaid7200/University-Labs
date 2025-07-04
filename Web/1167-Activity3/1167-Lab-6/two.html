@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question2</title>
+    <style>
+        body, body * {
+            color: white;
+            font-family: sans-serif;
+        }
+        .main-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100dvh;
+            width: 100dvw;
+            column-gap: 20px;
+        }
+        .right-form-container {
+            display: flex;
+            flex-direction: column;
+            width: 23dvw;
+            height: 42.5dvh;
+            background: #535de0;
+            padding: 10px;
+            box-sizing: border-box;
+            border-radius: 20px;
+        }
+        h1 {
+            margin: 0;
+            margin-left: -70px;
+        }
+        .username-container, .password-container {
+            display: flex;
+            flex-direction: column;
+            row-gap: 5px;
+        }
+        .remember-me-container, .dont-have-account-container {
+            display: flex;
+        }
+        .login-btn-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+        .right-form-container input[type="submit"] {
+            background-color: #f3c821;
+            color: #554bd6;
+            font-weight: bold;
+            font-size: 16px;
+            width: 100%
+        }
+        input[type="text"], input[type="Password"], input[type="submit"] {
+            border-radius: 20px;
+            border: none;
+            padding: 15px;
+        }
+        .dont-have-account-container {
+            margin-top: 10px;
+            justify-content: space-between;
+        }
+        .right-form-container * {
+            padding: 5px;
+        }
+        .right-form-container h1 {
+            color: white;
+            text-align: center;
+        }
+        .freepik-container {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .left-img-container {
+            width: 23dvw;
+            height: 42.5dvh;
+            overflow: hidden;
+            border-radius: 20px;
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="right-form-container">
+            <form>
+                <h1>Log in</h1>
+                <div class="username-container">
+                    <label for="Username">Username *</label>
+                    <input type="text" placeholder="Enter your Username">
+                </div>
+                <div class="password-container">
+                    <label for="Password">Password *</label>
+                    <input type="Password" placeholder="Enter your Password">
+                </div>
+                <div class="remember-me-container">
+                    <input type="checkbox"> <label for="Remember me">Remember me</label>
+                </div>
+                <div class="login-btn-container">
+                    <input type="submit" value="LOGIN">
+                </div>
+                <div class="dont-have-account-container">
+                    <a href="#">Forgot password?</a>
+                    <a href="#">Don't have an account?</a>
+                </div>
+                <div class="freepik-container">
+                    <p>Image from<a href="#">Freepik</a></p>
+                </div>
+            </form>
+        </div>
+        <div class="left-img-container">
+            <img src="guy-q12.jpg" alt="image of a guy holding a phone">
+        </div>
+
+    </div>
+</body>
+</html>

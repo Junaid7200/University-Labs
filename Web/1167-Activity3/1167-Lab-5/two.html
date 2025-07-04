@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question2</title>
+    <style>
+        h2 {
+            font-weight: normal;
+        }
+        .text-increased {
+            padding-right: 50px;
+        }
+    </style>
+</head>
+<body>
+    <form style="margin-left: 40%;">
+        <table>
+            <tr>
+                <td colspan="2">
+                    <h2 style="margin-left: 40px;">Novell Services Login</h2>
+                </td>
+            </tr>
+            <tr>
+                <td>Username</td>
+                <td>
+                    <input class="text-increased" type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td>
+                    <input class="text-increased" type="password">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    City of <br> Employment
+                </td>
+                <td>
+                    <input class="text-increased" type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Web Server:
+                </td>
+                <td>
+                    <select name="webserver" >
+                        <option value="" disabled selected hidden>—Choose a server—</option>
+                        <option value="webserver1">webserver1</option>
+                        <option value="webserver2">webserver2</option>
+                        <option value="webserver3">webserver3</option>
+                    </select>
+                </td>
+            </tr>   
+            <tr>
+                <td style="padding-top: 20px"  rowspan="5">Please specify <br> your role:</td>
+            </tr>
+                <tr>
+                    <td style="padding-top: 20px">
+                        <input type="radio" name="role" value="admin">
+                        Admin
+                    <td>
+                </tr>
+                <tr>    
+                    <td>
+                        <input type="radio" name="role" value="admin">
+                        Engineer
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="radio" name="role" value="admin">
+                        Manager
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="radio" name="role" value="admin">
+                        Guest
+                    </td>
+                </tr>
+            <tr>
+                <td style="padding-top: 30px" rowspan="4">
+                    Single Sign-on <br> to the following:
+                </td>
+            </tr>
+                <tr>
+                    <td style="padding-top: 30px">
+                        <input type="checkbox">
+                        Mail
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="checkbox">
+                        Payroll
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <input type="checkbox">
+                        Self-service
+                    </td>
+                </tr>
+                
+                <tr>
+                    <td colspan="3" style=" padding-left: 90px">
+                        <input type="submit" value="Login">
+                        <input type="reset">
+                    </td>
+                    
+                </tr>
+        </table>
+    </form>
+</body>
+</html>

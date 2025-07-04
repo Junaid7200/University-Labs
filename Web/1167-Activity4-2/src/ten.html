@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Question10</title>
+  <script src="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.js"></script>
+  <link href="./output.css" rel="stylesheet">
+
+</head>
+<body class="bg-blue-600 flex justify-center items-center min-h-screen p-5">
+
+  <div class="flex w-full max-w-4xl justify-between items-center">
+
+    <!-- Left Section -->
+    <div class="text-white pr-5">
+      <h1 class="text-5xl font-bold leading-tight pl-5 relative">Form<br>Validation<br>JavaScript
+        <div class="absolute left-0 top-16 h-[80%] w-1 bg-white rounded-md"></div>
+      </h1>
+    </div>
+
+    <!-- Form Section -->
+    <div class="bg-white rounded-lg p-6 w-full max-w-sm shadow-md">
+      <h2 class="text-2xl text-gray-800 mb-6">Signup</h2>
+      <form id="signupForm">
+        <!-- Email Group -->
+        <div class="mb-4 relative" id="emailGroup">
+          <input type="email" id="email" placeholder="coding@gmail" value="codinglab@gmail" class="w-full p-3 border border-gray-300 rounded-md text-gray-700 placeholder-gray-400 focus:border-blue-600">
+          <div class="text-red-500 text-xs mt-1">Please enter a valid email address</div>
+        </div>
+
+        <!-- Password Group -->
+        <div class="mb-4 relative" id="passwordGroup">
+          <input type="password" id="password" placeholder="Password" value="codinglab123" class="w-full p-3 border border-gray-300 rounded-md text-gray-700 placeholder-gray-400 focus:border-blue-600">
+          <span class="absolute right-3 top-1/2 transform -translate-y-1/2 cursor-pointer text-gray-500">👁️</span>
+          <div class="text-red-500 text-xs mt-1">Please enter at least 8 characters with a number, symbol, capital and small letter</div>
+        </div>
+
+        <!-- Confirm Password Group -->
+        <div class="mb-4 relative" id="confirmPasswordGroup">
+          <input type="password" id="confirmPassword" placeholder="Confirm password" value="codinglab12" class="w-full p-3 border border-gray-300 rounded-md text-gray-700 placeholder-gray-400 focus:border-blue-600">
+          <span class="absolute right-3 top-1/2 transform -translate-y-1/2 cursor-pointer text-gray-500">👁️</span>
+          <div class="text-red-500 text-xs mt-1">Passwords don't match.</div>
+        </div>
+
+        <button type="submit" class="w-full p-3 bg-blue-600 text-white rounded-md font-bold hover:bg-blue-700 transition-colors">Signup Now</button>
+      </form>
+    </div>
+
+  </div>
+
+  <script>
+    // Get form elements
+    const form = document.getElementById('signupForm');
+    const passwordToggles = document.querySelectorAll('.password-toggle');
+    
+    // Add event listeners for password visibility toggle
+    passwordToggles.forEach(toggle => {
+      toggle.addEventListener('click', function() {
+        const input = this.previousElementSibling;
+        if (input.type === 'password') {
+          input.type = 'text';
+          this.textContent = '👁️';
+        } else {
+          input.type = 'password';
+          this.textContent = '👁️';
+        }
+      });
+    });
+    
+    // Form submission handling (for demonstration)
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Validation logic would be implemented here
+      alert('Form submitted!');
+    });
+  </script>
+</body>
+</html>

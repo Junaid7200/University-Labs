@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question5</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+    }
+    li {
+        line-height: 30px;
+        text-align: left;
+        padding-left: 20px;
+        width: 150px;
+        height: 30px;
+        margin: 1px 0;
+        font-weight: bold;
+        color: white;
+        border-radius: 5px;
+        margin-left: 40%;
+        
+    }
+    ol {
+        text-align: center;
+        list-style-position: inside;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    li::marker {
+        content: counter(list-item) " "; /* Removes the dot */
+    }
+    
+</style>
+</head>
+<body style="color : white">
+    <ol reversed start="7">
+        <li style="background-color: #007376;"> Application</li>
+        <li style="background-color: #009ca5;"> Presentation</li>
+        <li style="background-color: #64cdc9;"> Session</li>
+        <li style="background-color: #023f76;"> Transport</li>
+        <li style="background-color: #006a8e;"> Network</li>
+        <li style="background-color: #0091bd;"> Data Link</li>
+        <li style="background-color: rgba(0,115,118,255);">Physical</li>
+    </ol>
+</body>
+</html>

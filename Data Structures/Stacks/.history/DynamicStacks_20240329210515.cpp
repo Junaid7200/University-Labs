@@ -1,0 +1,249 @@
+#include <iostream>
+using namespace std;
+// dynamic stacks are created using linked lists, you can use singly or doubly or circular linked lists i guess...the following code is for dynamic stacks using doubly linked lists
+// the goal is to insert at the end of the stack, delete from the end of the stack and also display the linked list in reverse order just like how stacks should be
+// displayed. 
+
+
+// node class for the linked list
+class Node
+{
+public:
+    char Data;
+    Node *next;
+    Node *previous;
+
+public:
+    char getData()
+    {
+        return Data;
+    }
+    Node *getNext()
+    {
+        return next;
+    }
+    Node *getPrev()
+    {
+        return previous;
+    }
+    void setPrev(Node *n)
+    {
+        previous = n;
+    }
+    void setData(char data)
+    {
+        this->Data = data;
+    }
+    void setNext(Node *n)
+    {
+        this->next = n;
+    }
+
+    Node() {}
+
+    Node(char Data)
+    {
+        this->Data = Data;
+    }
+    Node(char Data, Node *Next)
+    {
+        this->Data = Data;
+        next = Next;
+    }
+};
+
+// the doubly linked list class to create doubly linked lists in our stack
+class DoublyList
+{
+
+public:
+    Node *Head; // this is the head of the list
+    DoublyList()
+    {
+        Head = NULL;
+    }
+    // need to print the list backwards since stack ke ander ulta display hota hai sab. so 1->2->3 should be 3 2 1. but addresses same his rehege next and prev ke
+    void printBackwards()
+    {
+        if (!Head)
+        {
+            cout << "stack is empty." << endl;
+            return;
+        }
+
+        Node *tail = Head;
+        while (tail->getNext() != NULL)
+        {
+            tail = tail->getNext();
+        }
+
+        Node *current = tail;
+        while (current != NULL)
+        {
+            cout << current->getData() << endl;
+            current = current->getPrev();
+        }
+        cout << endl;
+    }
+
+    // insert method for list, but remember, only insert at the end since it's a stack
+    void InsertNode(char data)
+    {
+        Node *newNode = new Node(data);
+        newNode->setNext(NULL);
+        newNode->setPrev(NULL);
+        // if this is the first insertion
+        if (!Head)
+        {
+            Head = newNode;
+            return;
+        }
+
+        Node *current = Head;
+
+        while (current->getNext() != NULL)
+        {
+
+            current = current->getNext();
+        }
+        // now the last element is stored in current
+        current->setNext(newNode);
+        newNode->setPrev(current);
+    }
+
+    // deletion method for linked list but we can only delete the last element since its a stack
+    void DeleteLastNode()
+    {
+        if (!Head)
+        {
+            cout << "the stack is empty" << endl;
+            return;
+        }
+        // if the header is the element to be deleted
+        if (Head->getNext() == NULL) // if head is the only element in the list
+        {
+            Node *temp = Head;
+            delete temp;
+            Head = NULL;
+            return;
+        }
+        // delete the last element in the list simply
+        Node *current = Head;
+        while (current->getNext() != NULL)
+        {
+            current = current->getNext();
+        }
+        // now current is the last element of the list
+        Node *temp = current;              // for instance, current is 5
+        current->getPrev()->setNext(NULL); // 4 is pointing towards null now since it will be the last element since we will delete 5
+        delete temp;
+        return;
+    }
+    //this can be used to find out the size of our stack simply
+    int FindTop()
+    {
+        Node *current = Head;
+        int top = 0;
+        while (current != NULL)
+        {
+            current = current->getNext();
+            top++;
+        }
+        return top;
+    }
+};
+
+
+// This is the stack class where we will implement the above linked list
+class Stack
+{
+public:
+    //data member would be a object of the linked list class
+    DoublyList List;
+
+// default constructor
+    Stack()
+    {
+        List = DoublyList();
+    }
+
+    //displaying the stack
+    void Display()
+    {
+        List.printBackwards();
+    }
+    //inserting values into the stack, inserting at the end or at the top to be exact
+    void Push(char data)
+    {
+        List.InsertNode(data);
+        cout << data << " has been inserted into the stack " << endl;
+    }
+    //deleting the top element of the stack, jo element sab se baad mein insert hua hai basically
+    void Pop()
+    {
+        List.DeleteLastNode();
+        cout << "The top element has been removed from the stack." << endl;
+    }
+    //finding the size or number of elements in the stack
+    void Top()
+    {
+        cout << "the number of elements in the stack is : " << List.FindTop() << endl;
+    }
+
+    //INFIX TO POSTFIX:
+    //the use case and logic
+// The compiler scans the expression either from left to right or from right to left. Consider the expression: a + b * c + d
+// The compiler first scans the expression to evaluate the expression b * c, then again scans the expression to add a to it. 
+// The result is then added to d after another scan. 
+// The repeated scanning makes it very inefficient. Infix expressions are easily readable and solvable by humans whereas the computer cannot differentiate the operators and parenthesis easily so, it is better to convert the expression to postfix(or prefix) form before evaluation.
+// The corresponding expression in postfix form is abc*+d+. The postfix expressions can be evaluated easily using a stack.
+
+// simply, ager expression infix hai to phir compiler ko multiples times scan kerna pere ga kyuu ke precedence ka order nai pta, ager experssion pehle hi
+// postfix form mein hai to phir compiler ko multiples times scan nai kerna perega since precedence perfect order mein hai already 
+
+// OPERATOE PRECEDENCE:
+// sab se pehle parenthesis wala expression
+// uske baad power if there is any power (eg: 2^2)
+};
+
+int main()
+{
+    
+
+    Stack S1 = Stack();
+    S1.Push('A');
+    S1.Push('B');
+    S1.Push('C');
+    S1.Push('D');
+    S1.Push('E');
+    S1.Push('F');
+    S1.Display();
+    S1.Pop();
+    S1.Pop();
+    S1.Pop();
+    S1.Display();
+    S1.Top();
+    
+    // Code for checking the working of the doubly linked list that is to be used in the stack below
+    //  DoublyList DLL = DoublyList();
+    //  DLL.InsertNode(1);
+    //  DLL.InsertNode(2);
+    //  DLL.InsertNode(3);
+    //  DLL.InsertNode(4);
+    //  DLL.InsertNode(5);
+    //  char top = DLL.FindTop();
+    //  cout << top << endl;
+    //  DLL.printBackwards();
+    //  DLL.DeleteLastNode();
+    //  DLL.printBackwards();
+    //  DLL.DeleteLastNode();
+    //  DLL.printBackwards();
+    //  DLL.DeleteLastNode();
+    //  DLL.printBackwards();
+    //  DLL.DeleteLastNode();
+    //  DLL.printBackwards();
+    //  DLL.DeleteLastNode();
+    //  DLL.printBackwards();
+
+    return 0;
+}

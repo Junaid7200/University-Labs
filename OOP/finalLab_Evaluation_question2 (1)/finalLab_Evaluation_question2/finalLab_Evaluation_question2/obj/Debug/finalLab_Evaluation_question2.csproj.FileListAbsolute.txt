@@ -1,0 +1,14 @@
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.exe.config
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.exe
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.pdb
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.csproj.AssemblyReference.cache
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.csproj.CoreCompileInputs.cache
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.exe
+C:\Users\junai\source\repos\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.pdb
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.exe.config
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.exe
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\bin\Debug\finalLab_Evaluation_question2.pdb
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.csproj.AssemblyReference.cache
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.csproj.CoreCompileInputs.cache
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.exe
+J:\downloads\3RD Semester\OOP labs and home tasks\finalLab_Evaluation_question2 (1)\finalLab_Evaluation_question2\finalLab_Evaluation_question2\obj\Debug\finalLab_Evaluation_question2.pdb

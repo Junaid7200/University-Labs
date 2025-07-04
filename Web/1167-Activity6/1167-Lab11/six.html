@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question6</title>
+    <script>
+        function summy(event) {
+            event.preventDefault();
+            let input = document.getElementById("tenDigit").value; // keep it as a string
+            let sum = 0;
+            let values = input.split(/[\s,]+/);  // Now you can safely split it by space or comma
+            values = values.map(Number); // Convert to numbers
+            const array2D = [
+            values.slice(0, 5),
+            values.slice(5, 10)
+        ];
+            if (values.length !== 10) {
+                alert('Please enter exactly 10 values separated by spaces or commas.');
+                return;
+            }
+            for (let i = 0; i < 2; i++) {
+                for (let j = 0; j < 5; j++) {
+                    sum += array2D[i][j];
+                }
+            }
+            alert(sum);
+        }
+
+    </script>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form {
+            width: 250px;
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        input {
+            border: 1px solid rgb(43, 112, 209);
+            padding: 2px 5px;
+            border-radius: 2px;
+        }
+        .btn-container {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+        button {
+            background-color: rgb(43, 112, 209);
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 2px;
+            cursor: pointer;
+        }
+        #cancel {
+            border:1px solid rgb(195, 192, 192);
+            background-color: white;
+            color: rgb(43, 112, 209);
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <label for="input"><b>Enter Ten Values:</b></label>
+            <br>
+            <input id="tenDigit"  type="text">
+            <br>
+            <div class="btn-container">
+                <button onclick="summy(event)" id="sum">OK</button>
+                <button id="cancel">Cancel</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

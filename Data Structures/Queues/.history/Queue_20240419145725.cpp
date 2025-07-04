@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+
+class QNode {
+    int data;
+    QNode* next;
+    QNode(int d)
+    {
+        data = d;
+        next = NULL;
+    }
+    void setData(int data) {this -> data = data;}
+    int getData() {return data;}
+};
+
+int main () {
+
+
+
+
+
+return 0;
+}

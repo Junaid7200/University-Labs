@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question4</title>
+    <script>
+        function checkPrimeNumber(){
+            var num = document.getElementById("number").value;
+            var flag = 0;
+            if (validateNum(num)) {
+                for (var i = 2; i < num; i++) {
+                    if (num % i == 0) {
+                        flag = 1;
+                        alert("Not Prime Number");
+                        break;
+                    }
+                }
+                if (flag == 0) {
+                    alert("Prime Number");
+        }
+    }
+        }
+        function validateNum(num){
+            var num_pattern = /^[0-9]+$/;
+            if (isNaN(num) || num.match(num_pattern)) {
+                return true;
+            }
+            else if (num >= 1000) {
+                alert("Number must be less than 1000");
+                return false
+            }
+            else {
+                alert("Enter only Numeric Value");
+                return false
+            }
+        }
+    </script>
+    <style>
+        .main-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        form *{
+            margin: 2px;
+        }
+        input{
+            box-sizing: border-box;
+            padding: 0;
+            padding: 4px 12px;
+        }
+        input[type=text]{
+            width: 200px;
+            padding: 6px 10px;
+            border-radius: 2px;
+            border: 2px solid rgba(0, 145, 255, 1);
+            box-shadow: 0 0 5px rgba(0, 145, 255, 1);
+        }
+        input[type=text]:focus {
+            outline: none;
+            border: 2px solid rgba(0, 145, 255, 1);
+            box-shadow: 0 0 5px rgba(0, 145, 255, 1);
+
+        }
+        input[type=text]::placeholder {
+            font-weight: bold;
+            color: rgb(209, 207, 223);
+        }
+        input[type=submit]{
+            background-color: #26a74b;
+            color: white;
+            border-radius: 4px;
+            padding: 10px 12px;
+            padding-top: 16px ;
+            border: none;
+            width: 140px;
+            font-weight: bold;
+            font-size: 8px;
+        }
+        input[type=reset]{
+            background-color: #d73440;
+            color: #d4c6c6;
+            border-radius: 4px;
+            padding: 10px 14px;
+            border: none;
+            font-weight: bold;
+            font-size: 10px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <input type="text" placeholder="Enter Only Number" id="number"><br>
+            <input type="submit" value="Check Prime Number" onclick="checkPrimeNumber()" style="display: inline-block;">
+            <input type="reset" value="Reset" style="display: inline-block;">
+        </form>
+    </div>
+</body>
+</html>

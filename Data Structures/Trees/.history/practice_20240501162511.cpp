@@ -1,0 +1,58 @@
+#include <iostream>
+using namespace std;
+
+// Define a class for the tree node
+class TreeNode {
+public:
+    int data;
+    TreeNode* left;
+    TreeNode* right;
+    
+    // Constructor to initialize data and pointers
+    TreeNode(int value) : data(value), left(nullptr), right(nullptr) {}
+};
+
+// Function to insert a new node into the binary tree
+TreeNode* insert(TreeNode* root, int value) {
+    // If the tree is empty, create a new node as the root
+    if (root == nullptr) {
+        return new TreeNode(value);
+    }
+    
+    // Otherwise, recursively insert into the left or right subtree
+    if (value < root->data) {
+        root->left = insert(root->left, value);
+    } else {
+        root->right = insert(root->right, value);
+    }
+    
+    return root;
+}
+
+// Function to perform inorder traversal of the binary tree
+void inorderTraversal(TreeNode* root) {
+    if (root != nullptr) {
+        inorderTraversal(root->left);
+        cout << root->data << " ";
+        inorderTraversal(root->right);
+    }
+}
+
+int main() {
+    // Create an empty binary tree
+    TreeNode* root = nullptr;
+    
+    // Insert some values into the binary tree
+    root = insert(root, 10);
+    root = insert(root, 5);
+    root = insert(root, 15);
+    root = insert(root, 7);
+    root = insert(root, 3);
+    
+    // Perform inorder traversal to display the elements of the tree
+    cout << "Inorder Traversal: ";
+    inorderTraversal(root);
+    cout << endl;
+    
+    return 0;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question3</title>
+    <script>
+        function areaOfTriangle(event) {
+            event.preventDefault();
+            let side1 = parseFloat(document.getElementById('side1').value);
+            let side2 = parseFloat(document.getElementById('side2').value);
+            let side3 = parseFloat(document.getElementById('side3').value);
+
+            let s = (side1 + side2 + side3) / 2;
+            let area = Math.sqrt(s * (s - side1) * (s - side2) * (s - side3));
+            
+            document.getElementById('answer').innerText = area.toFixed(2);
+        }
+    </script>
+    <style>
+        .main-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form {
+            margin: 20px;
+            width: 300px;
+            height: 200px;
+        }
+        form * {
+            margin: 10px 0;
+        }
+        img {
+            width: 300px;
+            height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <form>
+            <h4>JavaScript function to find the area of a triangle</h4>
+            <br>
+            <label for="">Enter the value of side 1: </label>
+            <input type="text" value="3" id="side1"><br>
+            <label for="">Enter the value of side 2: </label>
+            <input type="text" value="4" id="side2"><br>
+            <label for="">Enter the value of side 3: </label>
+            <input type="text" value="5" id="side3"><br>
+            <div class="btn-container">
+                <button onclick="areaOfTriangle(event)">Click Here!</button>
+            </div>
+            <p style="display: flex; justify-content: center; align-items: center;">Area of Triangle: <span id="answer"></span></p>
+        </form>
+        <img src=".\triangle.png" alt="picture of triangle">
+    </div>
+</body>
+</html>

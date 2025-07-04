@@ -1,0 +1,99 @@
+#include <iostream>
+using namespace std;
+
+
+class Node {
+    public:
+    int data;
+    Node* next;
+
+    Node(int data) {
+        this -> data = data;
+        this -> next = NULL;
+}
+void setData(int data) { this -> data = data; }
+void setNext(Node* node) { this -> next = node; }
+int getData() { return this -> data; }
+Node* getNext() { return this -> next; }
+};
+
+class LinkedList {
+    Node* Head;
+    int size;
+    int currentSize = 0;
+    void setSize(int s) { this -> size = s; }
+    int GetNumberOfElements() {return currentSize;}
+
+    LinkedList(int size) {
+        Head = NULL;
+        setSize(size);
+    }
+    bool isFull() {
+        if (currentSize == size) {
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+    bool isEmpty() {
+        if (Head == NULL) {
+            return true;
+        }
+        else {
+            return false;
+        }
+    }
+
+    void insert(int data) {
+        if (isFull()) {
+            cout << "List is full" << endl;
+            return;
+        }
+        Node* newNode = new Node(data);
+        newNode->setNext(NULL);
+
+        if (Head == NULL) {
+            Head = newNode;
+            currentSize++;
+            return;
+    }
+    Node* current = Head;
+    while (current -> getNext() != NULL) {
+        current = current -> getNext();
+    }
+    current -> setNext(newNode);
+    currentSize++;
+    }
+    void pop() {
+        if (isEmpty()) {
+            cout << "List is empty" << endl;
+            return;
+        }
+        Node* current = Head;
+        while (current && current -> getNext() != NULL) {
+            current = current -> getNext();
+    }
+    if (current == Head) {
+        Head = NULL;
+    }
+    else {
+        Node* temp = current -> getNext();
+        current -> setNext(NULL);
+    }
+    currentSize--;
+    }
+
+};
+
+
+
+
+int main () {
+
+
+
+
+
+return 0;
+}
