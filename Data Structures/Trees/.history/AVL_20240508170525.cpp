@@ -1,4 +1,0 @@
-// avl means Adelson, Velsky and Landis since these dudes came up with AVL trees
-// each node has a balance factor, which is the difference between its left and right subtree, a node is balanced if this factor is -1 or 0 or 1
-// so whenever the factor is other then -1 0 and 1, that node is unbalanced, so we must balance it
-// we perform rotations in order to balance the tree, there are 4 types of rotations, left right and double right and double left rotations

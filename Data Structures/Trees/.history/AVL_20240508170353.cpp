@@ -1,2 +1,0 @@
-// avl means Adelson, Velsky and Landis since these dudes came up with AVL trees
-// each node has a balance factor, which is the difference between its left and right subtree, a node is balanced if this factor is -1 or 0 or 1
