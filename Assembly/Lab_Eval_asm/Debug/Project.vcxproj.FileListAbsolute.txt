@@ -1,4 +1,0 @@
-C:\Users\aqbil\Downloads\asmbook-main\Project32_VS2022\Debug\Project.exe
-J:\downloads\Project32_VS2022\Debug\Project.exe
-J:\downloads\Irvine ASM template\Debug\ASM_Project.exe
-J:\downloads\Lab_Eval_asm\Debug\ASM_Project.exe
